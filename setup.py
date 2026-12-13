@@ -7,7 +7,7 @@ setup(
     install_requires=[],
     entry_points={},
     author='Athanasios Delis, Stylianos Kandylakis',
-    author_email='athanasiosdelis@gmail.com, stelkcand@gmail.com',
+    author_email='athanasiosdelis@gmail.com',
     description='A package that creates python 3.8 virtual environments on Google  Colab and Jupyter Notebooks in Linux OS or WSL Systems.',
     long_description=open('README.md').read(),
     long_description_content_type='text/markdown',
